@@ -1,5 +1,5 @@
 import { Controller, Post, Body } from '@nestjs/common';
-import { TransferUseCase } from '../usecases/transferUseCase';
+import { TransferUseCase } from '../../application/usecases/transferUseCase';
 import { Transfer } from '../../domain/entities/transfer';
 
 @Controller('transfers')
